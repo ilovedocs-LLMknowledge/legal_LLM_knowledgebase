@@ -3,14 +3,13 @@ order: 2
 title: Google AI Studio
 ---
 
+*Дата обновления: 2026-08-23*
+
 <note type="info">
 
 Google AI Studio -- песочница, в которой можно обращаться к моделям Gemini напрямую, как разработчик: выбирать модель, задавать глубину размышлений и системную инструкцию, вручную чистить историю диалога.
 
 </note>
-
-**Дата составления:** 2026-08-23\
-**Статус:** 💡 Актуально
 
 **Открыть:** [aistudio.google.com](https://aistudio.google.com) · **Журнал обновлений Gemini API:** [ai.google.dev/gemini-api/docs/changelog](https://ai.google.dev/gemini-api/docs/changelog)
 

@@ -3,14 +3,13 @@ order: 1
 title: Gemini Notebook (NotebookLM)
 ---
 
+*Дата обновления: 2026-10-27*
+
 <note type="info">
 
 Сервис Google для работы с большими массивами документов: загружаете свои источники -- нейросеть отвечает строго по ним и показывает, откуда взят каждый вывод.
 
 </note>
-
-**Дата составления:** 2026-10-27\
-**Статус:** 💡 Актуально
 
 **Открыть:** [notebooklm.google.com](https://notebooklm.google.com) · **Справка:** [support.google.com/gemininotebook](https://support.google.com/gemininotebook) (прежний адрес `support.google.com/notebooklm` пока тоже работает).
 
