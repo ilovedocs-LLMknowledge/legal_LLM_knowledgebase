@@ -73,7 +73,7 @@ title: Глоссарий
 
 -  [Галлюцинации нейросетей](./../znakomstvo-s-nejrosetyami/gallyutsinatsii) -- почему модель выдумывает факты и как RAG снижает риск
 
--  [Контекстное окно](./../znakomstvo-s-nejrosetyami/kontekstnoe-okno) -- как работать с большими объемами текста
+-  [Контекстное окно](./../znakomstvo-s-nejrosetyami/kontekstnoe-okno/_index) -- как работать с большими объемами текста
 
 ---
 
