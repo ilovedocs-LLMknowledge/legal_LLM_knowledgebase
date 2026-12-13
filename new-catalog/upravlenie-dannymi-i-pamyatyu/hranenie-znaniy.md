@@ -207,7 +207,7 @@ Markdown -- это обычный текст с минимальной разм�
 
 -  [MCP-серверы](./../agentskiy-ii/kastomizaciya-agentov/mcp) -- как агент получает доступ к внешним хранилищам
 
--  [Форматы данных и API](./../instrumenty/vayb-koding/formaty-dannyh-i-api) -- форматы для данных, а не для документов: JSON, CSV, XML, YAML
+-  [Форматы данных](./../instrumenty/vayb-koding/formaty-dannyh-i-api) -- форматы для данных, а не для документов: JSON, CSV, XML, YAML
 
 ## Дополнительные материалы
 

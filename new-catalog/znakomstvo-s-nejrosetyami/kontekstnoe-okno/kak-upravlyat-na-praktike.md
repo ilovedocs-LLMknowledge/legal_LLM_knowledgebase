@@ -73,7 +73,7 @@ title: Управление контекстом
 
 -  [Вайб-кодинговые проекты участников](./../../proekty-uchastnikov/vayb-kodingovye-proekty) -- в списке есть инструменты конвертации, созданные участниками сообщества
 
--  [Форматы данных и API](./../../instrumenty/vayb-koding/formaty-dannyh-i-api) -- чем структурированные форматы данных удобны программам
+-  [Форматы данных](./../../instrumenty/vayb-koding/formaty-dannyh-i-api) -- чем структурированные форматы данных удобны программам
 
 -  [ИИ и офисные форматы файлов](./../../scenarii-yuridicheskoy-raboty/sostavlenie-dokumentov/fayly-i-formaty) -- как устроены файлы `.docx`, `.doc` и `.pdf` и как с ними работает модель
 

@@ -98,7 +98,7 @@ version: 1.0.0
 
 -  [Основы промптинга](./../../znakomstvo-s-nejrosetyami/prompting) -- скилл -- это тоже промпт, только структурированный
 
--  [Форматы данных и API](./../../instrumenty/vayb-koding/formaty-dannyh-i-api) -- что такое YAML, в котором записан заголовок скилла
+-  [Форматы данных](./../../instrumenty/vayb-koding/formaty-dannyh-i-api) -- что такое YAML, в котором записан заголовок скилла
 
 ## Дополнительные материалы
 

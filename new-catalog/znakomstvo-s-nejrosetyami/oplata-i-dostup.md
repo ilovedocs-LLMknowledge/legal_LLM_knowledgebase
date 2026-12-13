@@ -3,7 +3,7 @@ order: 6
 title: Оплата и доступ из России
 ---
 
-*Дата обновления: 2026-12-08*
+*Дата обновления: 2026-12-13*
 
 <note type="info">
 
@@ -76,6 +76,8 @@ title: Оплата и доступ из России
 -  [История блокировки после проверки документов](https://www.reddit.com/r/Anthropic/comments/1xi6vsk/claude_account_suspended_right_after_verifying/) и [обсуждение блокировки корпоративных аккаунтов](https://news.ycombinator.com/item?id=47825735) -- пользовательские сообщения; причины блокировок независимо не установлены
 
 -  [Сбор пользовательских историй о блокировках Claude](https://habr.com/ru/articles/1095254/) -- каталог случаев, который не следует считать репрезентативной статистикой риска
+
+-  [«Клод и Джерри»](https://t.me/ClaudeAndJerry_bot?startapp) -- игра Яна Стригова в Telegram. В [анонсе](https://t.me/strigovs/348) автор рассказывает, как блокировки аккаунтов Claude напомнили ему мультфильм «Том и Джерри»
 
 -  [Разъяснение МВД об использовании средств маскировки IP-адреса](https://www.interfax-russia.ru/moscow/main/mvd-rf-oproverglo-obvineniya-v-osmotre-telefonov-grazhdan-na-predmet-ispolzovaniya-vpn-servisov) -- сообщение Интерфакса
 
